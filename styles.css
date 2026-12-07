@@ -50,7 +50,7 @@ nav {
   text-decoration: none;
 }
 .hero {
-  display: flex;
+  display:grid;
   justify-content: space-between;
   margin-bottom: 16px;
   width:200%;
