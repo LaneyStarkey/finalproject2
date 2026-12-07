@@ -53,8 +53,7 @@ nav {
   display: flex;
   justify-content: space-between;
   margin-bottom: 16px;
-  min-height:max-content;
-  min-width;: max-content
+  padding: 500px;
 }
 .hero-text {
   width: 50%;
