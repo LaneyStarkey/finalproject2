@@ -95,7 +95,7 @@ nav {
   background-color: #96f77b;
 }
 .button:focus {
-  outline: 3px solid #243A30;
+  outline: 3px solid #88e09a;
 }
 .button:active {
   background-color: #000000;
