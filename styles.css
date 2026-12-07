@@ -53,8 +53,7 @@ nav {
   display:grid;
   justify-content: space-between;
   margin-bottom: 16px;
-  width: fit-content;
-  height: fit-content;
+  width: 1920px;
 }
 .hero-text {
   width: 50%;
