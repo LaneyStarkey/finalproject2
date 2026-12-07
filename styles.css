@@ -34,9 +34,8 @@ nav {
   font-size: 30px;
   font-weight: 900;
   text-transform: uppercase;
-  letter-spacing: 2px;
+  letter-spacing: 0px;
   text-decoration: none;
-  margin-left: -10px;
 }
 .nav-links {
   display: flex;
