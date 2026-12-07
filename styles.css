@@ -54,6 +54,7 @@ nav {
   justify-content: space-between;
   margin-bottom: 16px;
   min-height: auto;
+  min-height: auto;
 }
 .hero-text {
   width: 50%;
