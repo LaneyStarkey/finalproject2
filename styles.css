@@ -4,7 +4,7 @@
   box-sizing: border-box;
   font-size: 18px;
   font-family: Avenir, Helvetica, Arial, sans-serif;
-  background-color: #F7E1C3;
+  background-color: #292827;
   color: #243A30;
 }
 h1, h2, h3 {
@@ -25,18 +25,11 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 5px 20px;
-  background-color: #243A30;
+  background-color: #342153;
   border-radius: 24px;
   margin-bottom: 16px;
 }
-.logo {
-  color: #F7E1C3;
-  font-size: 30px;
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  text-decoration: none;
-}
+
 .nav-links {
   display: flex;
 }
