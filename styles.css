@@ -81,7 +81,7 @@ nav {
 .button {
   display: inline-block;
   padding: 20px 44px;
-  background-color: #88e09a
+  background-color: #88e09a;
   color: #FFFFFF;
   font-weight: 900;
   text-transform: uppercase;
@@ -98,5 +98,5 @@ nav {
   outline: 3px solid #88e09a;
 }
 .button:active {
-  background-color: #88e09a;
+  background-color: #000000;
 }
