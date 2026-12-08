@@ -105,8 +105,8 @@ nav {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items:baseline;
-    gap: 10px;
+    align-items:center;
+    gap: 20px;
     min-height: 400px;
     padding: 5px 15px;
     background: #0b5cad;
