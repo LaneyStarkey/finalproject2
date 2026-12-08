@@ -110,7 +110,7 @@ nav {
     min-height: 400px;
     padding: 5px 15px;
     background: #342153;
-    background-image: url(images/pg1and2.png) 100%;
+    background-image: url(images/pg1and2.png) 100vh;
     color:#f4f1ea;
     text-align: center;
 }
