@@ -111,9 +111,7 @@ nav {
     padding: 5px 15px;
     color:#f4f1ea;
     text-align: center;
-    background-image: .url(../images/pg1and2.png);
-    height: fit-content;
-    width: fit-content;
+    background-color: #342153;
     background-repeat: repeat;
 
 }
