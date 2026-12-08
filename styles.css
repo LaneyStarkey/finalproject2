@@ -112,5 +112,9 @@ nav {
     background: #342153;
     color:#f4f1ea;
     text-align: center;
+    background-image: url(../images/pg1and2.png);
+    height:100vh;
+    background-repeat: repeat;
+
 }
 
