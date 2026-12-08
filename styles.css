@@ -113,8 +113,8 @@ nav {
     color:#f4f1ea;
     text-align: center;
     background-image: url(../images/pg1and2.png);
-    height:100%;
-    width:100%;
+    height: fit-content;
+    width: fit-content;
     background-repeat: repeat;
 
 }
