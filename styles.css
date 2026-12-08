@@ -118,3 +118,18 @@ nav {
     background-size:cover;
 }
 
+.hero-2{
+    display: grid;
+    flex-direction:inherit;
+    justify-content: center;
+    align-items:center;
+    gap: 20px;
+    min-height: 400px;
+    padding: 5px 15px;
+    color:#f4f1ea;
+    text-align: center;
+    background-color: #342153;
+    background-image: url(images/pg1and2.png);
+    background-size:cover;
+}
+
